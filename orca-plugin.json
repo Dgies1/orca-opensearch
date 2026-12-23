@@ -6,6 +6,9 @@
   "description": "Browse and change your OpenSearch indexes from Orca: documents, mappings, settings, aliases, templates, pipelines, snapshots and a query console. Unofficial.",
   "author": { "name": "Donny Gies", "url": "https://github.com/Dgies1" },
   "license": "MIT",
+  "repository": "https://github.com/Dgies1/orca-opensearch",
+  "homepage": "https://github.com/Dgies1/orca-opensearch#readme",
+  "icon": "assets/icon.png",
   "engines": { "orca": ">=1.4.291" },
   "execution": "trusted-worker",
   "pluginApi": 1,
@@ -35,5 +38,26 @@
     { "kind": "secrets:own" },
     { "kind": "storage:own" },
     { "kind": "workspace:read" }
+  ],
+  "cover": {
+    "path": "assets/search.png",
+    "alt": "Panel for OpenSearch: a list of indexes beside a table of products, with brands suggested for a search being typed."
+  },
+  "screenshots": [
+    {
+      "path": "assets/search.png",
+      "alt": "A search for kitchen products under 60, with matching brands and their counts suggested as it is typed.",
+      "caption": "Search with fields and values completed from the index."
+    },
+    {
+      "path": "assets/fields.png",
+      "alt": "The fields of a products index, with the brand field open to show how many products each brand has.",
+      "caption": "See a field's commonest values, and choose one to filter by it."
+    },
+    {
+      "path": "assets/console.png",
+      "alt": "Two requests in the console with values suggested in the second, beside the answer to the first.",
+      "caption": "Run any request, with suggestions as in Dev Tools."
+    }
   ]
 }

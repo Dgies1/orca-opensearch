@@ -84,7 +84,7 @@ npx -p typescript tsc -p .
 
 # Update CodeMirror: run in an empty folder with the packages in LICENSE-codemirror.txt and esbuild installed,
 # and a copy of panel/vendor/codemirror.entry.js.
-npx esbuild codemirror.entry.js --bundle --format=esm --minify --target=es2022 --outfile=codemirror.js
+npx esbuild codemirror.entry.js --bundle --format=esm --target=es2022 --outfile=codemirror.js
 ```
 
 ## License
