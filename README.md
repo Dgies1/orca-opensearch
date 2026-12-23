@@ -1,4 +1,4 @@
-# Panel for OpenSearch
+# OpenSearch for Orca
 
 Browse and change your [OpenSearch](https://opensearch.org) indexes from
 [Orca](https://www.onorca.dev), in the sidebar or in a window of its own.
@@ -29,14 +29,15 @@ and the Console asks before requests that delete or bulk-change data.
 
 ## Install
 
-You need Orca 1.4.291 or later. Run:
+You need Orca 1.4.291 or later. In Orca, open Settings → Plugins and search the community plugins
+for **OpenSearch for Orca**, or run:
 
 ```sh
 orca plugin install Dgies1/orca-opensearch
 ```
 
-Orca lists what the plugin can access and prints the same command with an approval code. Run that one
-to approve and install it, then open **OpenSearch** in the right sidebar.
+Orca lists what the plugin can access and asks you to approve it; the command prints itself again with
+an approval code to run. Then open **OpenSearch** in the right sidebar.
 
 To update later, run `orca plugin update dgies1.opensearch`.
 

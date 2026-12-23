@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
   "id": "opensearch",
-  "name": "Panel for OpenSearch",
-  "version": "0.1.0",
+  "name": "OpenSearch for Orca",
+  "version": "0.1.1",
   "description": "Browse and change your OpenSearch indexes from Orca: documents, mappings, settings, aliases, templates, pipelines, snapshots and a query console. Unofficial.",
   "author": { "name": "Donny Gies", "url": "https://github.com/Dgies1" },
   "license": "MIT",
@@ -41,7 +41,7 @@
   ],
   "cover": {
     "path": "assets/search.png",
-    "alt": "Panel for OpenSearch: a list of indexes beside a table of products, with brands suggested for a search being typed."
+    "alt": "OpenSearch for Orca: a list of indexes beside a table of products, with brands suggested for a search being typed."
   },
   "screenshots": [
     {
