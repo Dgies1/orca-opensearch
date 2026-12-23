@@ -1,0 +1,39 @@
+{
+  "manifestVersion": 2,
+  "id": "opensearch",
+  "name": "Panel for OpenSearch",
+  "version": "0.1.0",
+  "description": "Browse and change your OpenSearch indexes from Orca: documents, mappings, settings, aliases, templates, pipelines, snapshots and a query console. Unofficial.",
+  "author": { "name": "Donny Gies", "url": "https://github.com/Dgies1" },
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.291" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "opensearch",
+        "title": "OpenSearch",
+        "icon": "database",
+        "entry": "panel/index.html",
+        "ui": "html",
+        "whenHidden": "keep"
+      }
+    ],
+    "customEditors": [
+      {
+        "id": "window",
+        "title": "OpenSearch",
+        "filenames": ["OpenSearch"],
+        "frame": "isolated",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": [
+    { "kind": "secrets:own" },
+    { "kind": "storage:own" },
+    { "kind": "workspace:read" }
+  ]
+}

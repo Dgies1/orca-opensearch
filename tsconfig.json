@@ -1,0 +1,15 @@
+{
+  "extends": "./.orca/types/tsconfig.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noImplicitAny": false
+  },
+  "include": [
+    "src",
+    "panel"
+  ],
+  "exclude": [
+    "panel/vendor/*.js"
+  ]
+}
