@@ -3,6 +3,10 @@
 Browse and change your [OpenSearch](https://opensearch.org) indexes from
 [Orca](https://www.onorca.dev), in the sidebar or in a window of its own.
 
+![An index's documents in a table, with values suggested for a search being typed](assets/search.png)
+
+[Fields and their values](assets/fields.png) · [Console](assets/console.png) · Screenshots use invented data.
+
 This is an independent project. It is not made or endorsed by OpenSearch or Orca.
 
 ## What it does
@@ -22,6 +26,19 @@ This is an independent project. It is not made or endorsed by OpenSearch or Orca
 
 Saves are refused when a document changed since you opened it. Deleting an index asks for its name,
 and the Console asks before requests that delete or bulk-change data.
+
+## Install
+
+You need Orca 1.4.291 or later. Run:
+
+```sh
+orca plugin install Dgies1/orca-opensearch
+```
+
+Orca lists what the plugin can access and prints the same command with an approval code. Run that one
+to approve and install it, then open **OpenSearch** in the right sidebar.
+
+To update later, run `orca plugin update dgies1.opensearch`.
 
 ## Connect
 
